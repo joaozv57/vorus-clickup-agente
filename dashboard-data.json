@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 06:42",
+  "atualizado_em": "15/12/2026 02:47",
   "saude_geral": {
     "pct": 0,
     "status": "red"
@@ -58,6 +58,11 @@
   "tendencia_semanal": [
     {
       "dia": "Seg",
+      "criadas": 0,
+      "concluidas": 0
+    },
+    {
+      "dia": "Ter",
       "criadas": 0,
       "concluidas": 0
     }
