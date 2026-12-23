@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "22/12/2026 21:52",
+  "atualizado_em": "23/12/2026 01:51",
   "saude_geral": {
     "pct": 0,
     "status": "red"
@@ -63,6 +63,11 @@
     },
     {
       "dia": "Ter",
+      "criadas": 0,
+      "concluidas": 0
+    },
+    {
+      "dia": "Qua",
       "criadas": 0,
       "concluidas": 0
     }
